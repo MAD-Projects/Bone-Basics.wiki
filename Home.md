@@ -1,3 +1,3 @@
-Useful Pages
+## Useful Pages
 
 [[Finances|Finances]]
