@@ -1,3 +1,3 @@
-Welcome to the Bone-Basics wiki!
+Useful Pages
 
 [[Finances|Finances]]
