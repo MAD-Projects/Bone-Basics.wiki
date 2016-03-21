@@ -1,5 +1,3 @@
-#Finances
-
 ##Education Savings
 - [Coverdell Education Savings Account (IRS Rules)](https://www.irs.gov/publications/p970/ch07.html)
  - [Vanguard education savings account (ESA)](https://personal.vanguard.com/us/whatweoffer/college/vanguardesa)
