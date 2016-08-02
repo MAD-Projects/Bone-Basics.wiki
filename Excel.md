@@ -5,27 +5,32 @@
 ##[Excel Names - Named Ranges](http://www.contextures.com/xlNames01.html#videolabels)
 
 ##[The 10 most useful Excel keyboard shortcuts](http://www.techrepublic.com/blog/microsoft-office/the-10-most-useful-excel-keyboard-shortcuts/)
-> Add a comment to a cell	[Shift] [F2]  
+`Add a comment to a cell	[Shift] [F2] ` 
 
-> Open Print Preview	= [Ctrl] [F2]  
+`Open Print Preview	= [Ctrl] [F2] ` 
 
-> Fill selected cells with an entry you typed in one cell	[Ctrl] [Enter]  
+`Fill selected cells with an entry you typed in one cell	[Ctrl] [Enter]  `
 
-> Fill data down or to the right through selected cells	[Ctrl] D or [Ctrl ] R  
-> Create a name	[Ctrl [F3]  
+`Fill data down or to the right through selected cells	[Ctrl] D or [Ctrl ] R  `
 
-> Insert the current date or time	Ctrl] and ; (semicolon) or Ctrl and : (colon)  
+`Create a name	[Ctrl [F3]  `
 
-> Create a chart from a range of data	[F11]  
+`Insert the current date or time	Ctrl] and ; (semicolon) or Ctrl and : (colon)  `
 
-> Toggle the display of formulas	[Ctrl] ~  
+`Create a chart from a range of data	[F11]`
 
-> CTRL-1 to open the 'Format Cells' dialog  
+`Toggle the display of formulas	[Ctrl] ~  `
 
-> CTRL-2 to Bold the text
+`CTRL-1 to open the 'Format Cells' dialog  `
 
-> CTRl-3 to Italicisize the text
+`CTRL-2 to Bold the text`
 
-> ALT-F11 to open VB Editor
+`CTRl-3 to Italicisize the text`
 
-> CTRL-SHIFT-RIGHT and then DOWN to select all the data in current range
+`ALT-F11 to open VB Editor`
+
+`CTRL-SHIFT-RIGHT and then DOWN to select all the data in current range`
+
+`Shift + F11 - Insert a new sheet`
+
+`Alt + = for Autosum`
