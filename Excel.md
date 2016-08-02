@@ -1,3 +1,15 @@
 ##[Dependent Lists - Tables and INDIRECT](http://www.contextures.com/exceldatavaldependindextablesindirect.html)
 
 ##[Create Dependent Lists using Tables](http://www.contextures.com/exceldatavaldependindextables.html)
+
+##[Excel Names - Named Ranges](http://www.contextures.com/xlNames01.html#videolabels)
+
+##[The 10 most useful Excel keyboard shortcuts](http://www.techrepublic.com/blog/microsoft-office/the-10-most-useful-excel-keyboard-shortcuts/)
+> Add a comment to a cell	[Shift] [F2]  
+> Open Print Preview	= [Ctrl] [F2]  
+> Fill selected cells with an entry you typed in one cell	[Ctrl] [Enter]  
+> Fill data down or to the right through selected cells	[Ctrl] D or [Ctrl ] R  
+> Create a name	[Ctrl [F3]  
+> Insert the current date or time	Ctrl] and ; (semicolon) or Ctrl and : (colon)  
+> Create a chart from a range of data	[F11]  
+> Toggle the display of formulas	[Ctrl] ~  
