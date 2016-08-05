@@ -1,4 +1,5 @@
 [Excel Functions (by category)](https://support.office.com/en-us/article/Excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)
+[Five Useful Microsoft Excel Tricks You May Not Know About](http://lifehacker.com/five-useful-microsoft-excel-tricks-you-may-not-know-abo-1784780439)
 
 ##[Dependent Lists - Tables and INDIRECT](http://www.contextures.com/exceldatavaldependindextablesindirect.html)
 
