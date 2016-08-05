@@ -1,0 +1,1 @@
+[Access Query Rules](https://support.office.com/en-us/article/Examples-of-query-criteria-3197228C-8684-4552-AC03-ABA746FB29D8)
